@@ -1,6 +1,6 @@
 # 네이버 블로그 도우미 (클로드·챗GPT 스킬)
 
-- 영상: [네이버 블로그 자동화, API 키 없이 클로드·챗GPT로 (무료 배포)](https://youtu.be/(업로드 뒤))
+- 영상: [네이버 블로그 자동화, API 키 없이 클로드·챗GPT로 (무료 배포)](https://youtu.be/xeZ8kj3cGDQ)
 - 받기: [naver-blog-helper.zip](https://github.com/archigent/youtube-resources/raw/main/2026-12-14-naver-blog-helper/naver-blog-helper.zip) (PC에서 누르면 바로 내려받아집니다 · 클로드에는 압축을 풀지 말고 그대로 올립니다)
 
 클로드나 챗GPT에게 「블로그 글 써줘. 주제는 ○○」라고 하면 대화로 키워드 고르기부터 서식째 복사 한 장까지 같이 하는 스킬입니다. 무료이고, 네이버에 대신 로그인하거나 대신 올리지 않습니다. 발행 버튼은 직접 누릅니다.
